@@ -1,0 +1,7 @@
+.acc__list {
+    width: 100%;
+    max-height: 70vh; /* Ограничиваем высоту */
+    overflow-y: auto; /* Включаем прокрутку */
+     
+    display: block;
+}

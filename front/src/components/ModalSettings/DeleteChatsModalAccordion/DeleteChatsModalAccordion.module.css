@@ -1,0 +1,96 @@
+.accordionContainer {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #fff;
+  }
+  
+  .show {
+    display: block;
+  }
+  
+  .hide {
+    display: none;
+  }
+  
+  .toggleButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  
+  .accordionContent {
+    margin-top: 10px;
+  }
+  .accordionContent h3 {
+    font-family:  "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #578cc7;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .selectButton, .deleteButton {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    border-radius: 20px;
+
+  }
+  
+  .selectButton {
+    background-color: #578cc7;
+    color: white;
+    border: 2px solid #578cc7;
+    border-radius: 20px;
+    padding: 10px 16px;
+  
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+  
+    transition: 
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.2s ease;
+  }
+  
+  .selectButton:hover {
+    background-color: #ffffff;
+    color: #578cc7;
+    transform: scale(1.03);
+  }
+  
+  .deleteButton {
+    background-color: #578cc7;
+    color: white;
+    border: 2px solid #578cc7;
+    border-radius: 20px;
+    padding: 10px 16px;
+  
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+  
+    transition: 
+      background-color 0.3s ease,
+      color 0.3s ease,
+      transform 0.2s ease;
+  }
+  
+  .deleteButton:hover {
+    background-color: #ffffff;
+    color: #578cc7;
+    transform: scale(1.03);
+  }

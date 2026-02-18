@@ -1,0 +1,31 @@
+.tooltip {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(241, 241, 241, 0.8);
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 200px;
+}
+
+.title {
+    margin-bottom: 10px; /* Отступ снизу для заголовка */
+}
+
+.button {
+    background-color: #007bff; /* Цвет фона кнопок */
+    color: white; /* Цвет текста кнопок */
+    border: none;
+    border-radius: 4px; /* Скругленные углы кнопок */
+    padding: 8px 12px; /* Отступы внутри кнопок */
+    margin: 5px 0; /* Отступ между кнопками */
+    cursor: pointer; /* Курсор при наведении */
+    transition: background-color 0.3s; /* Плавный переход цвета фона */
+    width: 100%; /* Ширина кнопок */
+}
+
+.button:hover {
+    background-color: #0056b3; /* Цвет фона при наведении */
+}

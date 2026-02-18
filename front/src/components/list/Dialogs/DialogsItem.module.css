@@ -1,0 +1,98 @@
+.chatList {
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px;
+    /* border-bottom: 1px solid #ddd; */
+    cursor: pointer;
+    /* border-radius: 10px; */
+    transition: background-color 0.3s;
+    transition: transform 0.3s ease;
+    transition: background-color 0.3s, transform 0.3s ease;
+}
+
+.chatListShift{
+  transform: translateX(-50px);
+}
+  .chatList:hover {
+    background-color: rgba(112, 117, 121, 0.08);
+    /* border-radius: 10px; */
+    /* transform: scale(1.02); */
+  }
+  .activeChat {
+    background-color: #79aae0;
+  }  
+  .chatListBackground {
+    flex-shrink: 0;
+    border-bottom: 2px solid #ddd;
+    width: 80%;
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    
+    right: 10%;
+
+  }
+  
+  .chatListContent {
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .avatarContainer {
+    margin-right: 10px;
+  }
+  
+  .chatAvatar {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .name {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .name span {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .chatMessage {
+    color: #666;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    color: #000;
+    white-space: nowrap; /* Текст будет в одну строчку */
+    overflow: hidden; /* Скрываем лишний текст */
+    text-overflow: ellipsis; /* Добавляем троеточие */
+    max-width: 300px; /* Ограничиваем максимальную ширину блока */
+  }
+
+  .btnStatus {
+    display: flex; /* Устанавливаем flex для центрирования содержимого */
+    justify-content: center; /* Центрирование по горизонтали */
+    align-items: center; /* Центрирование по вертикали */
+    
+    width: 30px; /* Ширина кнопки */
+    height: 30px; /* Высота кнопки */
+    border-radius: 50%; /* Круглая форма */
+    color: #ffffff; /* Цвет текста */
+    border: none; /* Убираем стандартную рамку */
+    cursor: pointer; /* Указываем, что это кнопка */
+    /* Добавление теней для эффекта */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+    /* Убираем стили по умолчанию */
+    outline: none; 
+  }
+  
+  
+  
+  /* Эффект при нажатии */
+  .btnStatus:active {
+    transform: scale(0.95); /* Немного уменьшаем размер при нажатии */
+  }
+  

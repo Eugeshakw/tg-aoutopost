@@ -1,0 +1,15 @@
+.myBtn {
+    padding: 5px 15px;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    background: transparent;
+    
+    cursor: pointer;
+    border-radius: 8px;
+}
+.myBtn svg{
+    width: 20px;
+    height: 20px;
+}
+

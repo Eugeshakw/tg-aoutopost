@@ -1,0 +1,137 @@
+@keyframes slideUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.blockUsersModal {
+  position: relative;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Анимация скрытия */
+.blockUsersModal.hide {
+  animation: slideUp 0.5s forwards;
+}
+
+/* Анимация открытия */
+.blockUsersModal.show {
+  animation: slideDown 0.5s forwards;
+}
+
+.toggleAccordionBtn,
+.massBlockBtn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #578cc7;
+  color: white;
+  border: none;
+  font-family:  "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  text-align: center;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  
+  transition: background-color 0.3s ease;
+}
+
+.toggleAccordionBtn:hover,
+.massBlockBtn:hover {
+  background-color: #0056b3;
+}
+
+.accordionContent {
+  padding: 15px;
+  border-radius: 4px;
+  margin: 10px 0;
+  transition: height 0.5s ease, opacity 0.5s ease;
+  opacity: 1;
+}
+
+.accordionContent.hide {
+  height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: height 0.5s ease, opacity 0.5s ease;
+}
+
+.accordionContent.show {
+  height: auto;
+  opacity: 1;
+}
+
+.conFetchBlockuser {
+  padding: 10px; /* Отступы вокруг контейнера */
+  border: 1px solid #ccc; /* Граница вокруг контейнера */
+  border-radius: 8px; /* Закругленные углы */
+  background-color: #f9f9f9; /* Светлый фон */
+  max-height: 400px; /* Максимальная высота для ограничения */
+  overflow-y: auto; /* Прокрутка при переполнении */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Тень для глубины */
+  position: absolute;
+  top: 0;
+  right: -58%;
+}
+
+.userContainer {
+  cursor: pointer;
+  width: 200px;
+  margin: 5px 0; /* Отступы между пользователями */
+  padding: 5px; /* Внутренние отступы */
+  border: 1px solid #ddd; /* Граница для каждого пользователя */
+  border-radius: 4px; /* Закругленные углы для пользователей */
+  background-color: #fff; /* Белый фон для пользователя */
+  transition: background-color 0.3s; /* Плавный переход фона */
+}
+
+.userContainer:hover {
+  background-color: #e0f7fa; /* Цвет фона при наведении */
+}
+
+.userName {
+  margin: 0; /* Убираем отступы у заголовка */
+  font-size: 1.2em; /* Размер шрифта для имени */
+  color: #333; /* Цвет текста */
+}
+.masssubBlockBtn{
+  border-radius: 20px;
+  background: #676767;
+  padding: 15px;
+  color: #fff;
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.masssubBlockBtn:hover {
+  background-color: #acacac;
+}
+.userUsername {
+  margin: 5px 0 0; /* Отступы для описания */
+  color: #666; /* Цвет текста для описания */
+  font-size: 0.9em; /* Размер шрифта для описания */
+}

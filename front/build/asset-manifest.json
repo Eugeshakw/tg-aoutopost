@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2c8ca9c8.css",
+    "main.js": "/static/js/main.39e4b977.js",
+    "static/media/BlockUsers.svg": "/static/media/BlockUsers.40f005773ba0ae6979267c612d4b7c0d.svg",
+    "static/media/SettingBtn.svg": "/static/media/SettingBtn.dc3a08c23ffe866e33758f7d06b55e47.svg",
+    "static/media/AllChats.svg": "/static/media/AllChats.d3dbec44c88a18fb6907bd45f0e3e811.svg",
+    "static/media/UnreadChats.svg": "/static/media/UnreadChats.e38bbea280cff005bbc661409248c5f0.svg",
+    "index.html": "/index.html",
+    "static/media/UserEdit.svg": "/static/media/UserEdit.dc2be7cef339daf6294ffda8dd6e7450.svg",
+    "static/media/SendPhoto.svg": "/static/media/SendPhoto.65da44cbd2dd289438dc4dead157e818.svg",
+    "static/media/SendMessagesAll.svg": "/static/media/SendMessagesAll.15eab6a4e79eba9ded22034ceae29b72.svg",
+    "static/media/IconPhone.svg": "/static/media/IconPhone.b397e569fe5e545773c1835f459db23c.svg",
+    "static/media/ExitBtn.svg": "/static/media/ExitBtn.b809f2ace2834bd10e4e380e1b5f0926.svg",
+    "static/media/SendMessagePhoto.svg": "/static/media/SendMessagePhoto.abd576e4ccde9bb4ae31c866c02a0eaf.svg",
+    "static/media/EmojiIcon.svg": "/static/media/EmojiIcon.9a32076fa4f213018593f900f770676f.svg",
+    "static/media/Edit.svg": "/static/media/Edit.c492770912dd0ef8f9fea14d2fd8b21c.svg",
+    "static/media/Status.svg": "/static/media/Status.23f7ca188b5bf9c5c11359ab970cd0cc.svg",
+    "static/media/EditSettings.svg": "/static/media/EditSettings.d231a677162e2e457f5542d2a3369e68.svg",
+    "static/media/TimeOut.svg": "/static/media/TimeOut.42d255ae57b928915efc973ab4781a2a.svg",
+    "static/media/Iconcamera.svg": "/static/media/Iconcamera.0ed3f5f8610f95c7ea5895c4bd63b67b.svg",
+    "static/media/DeleteIcon.svg": "/static/media/DeleteIcon.60a011973a560d53b932c8831b1489cf.svg",
+    "static/media/Close.svg": "/static/media/Close.72a85ca10b851a07ff73bccd771d2324.svg",
+    "static/media/IconInfo.svg": "/static/media/IconInfo.3ba0a6028ddefa1770a546c473a460b6.svg",
+    "static/media/SendIcon.svg": "/static/media/SendIcon.69766c0d3024697b63e580aea3388870.svg",
+    "main.2c8ca9c8.css.map": "/static/css/main.2c8ca9c8.css.map",
+    "main.39e4b977.js.map": "/static/js/main.39e4b977.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c8ca9c8.css",
+    "static/js/main.39e4b977.js"
+  ]
+}

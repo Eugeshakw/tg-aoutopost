@@ -1,0 +1,52 @@
+.acc__img {
+    position: relative;
+    width: 100%;
+    min-height: 100%;
+}
+
+.acc__avatar {
+    overflow: hidden;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 3px solid teal;
+}
+
+.acc__item {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    padding: 7px 5px;
+}
+.acc__allChats{
+    background-color: blue;
+    overflow: hidden;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 3px solid teal;
+}
+
+.acc__counter {
+    display: none;
+    position: absolute;
+    color: #fff;
+    background-color: red;
+    font-size: 11px;
+    padding: 2px 6px;
+    text-align: center;
+    font-weight: 400;
+    border-radius: 50%;
+    right: 10%;
+    bottom: 0;
+}
+
+.acc__counter.active {
+    display: block;
+}
+
+.acc__item.selected {
+    border: 2px solid #007bff; /* Цвет обводки для выделенного элемента */
+    background-color: rgba(0, 123, 255, 0.1); /* Фон для выделенного элемента */
+  }
